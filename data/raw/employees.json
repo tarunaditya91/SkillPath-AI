@@ -1,0 +1,145 @@
+[
+    {
+        "employee_id": "EMP001",
+        "name": "Rahul Sharma",
+        "journey": "onboarding",
+        "current_role": "Graduate Engineer",
+        "target_role": "Python Backend Developer",
+        "jd_version": "1.0",
+        "current_skills": [
+            "Python",
+            "SQL",
+            "Git"
+        ],
+        "required_skills": [
+            "Python",
+            "SQL",
+            "Git",
+            "FastAPI",
+            "Docker",
+            "REST API"
+        ],
+        "resume": "Computer science graduate with Python and SQL project experience.",
+        "positive_feedback": [
+            "Strong Python fundamentals",
+            "Good problem solving"
+        ],
+        "improvement_feedback": [
+            "Limited API development",
+            "No container experience"
+        ],
+        "improvement_severity": 3,
+        "week1_expectations": [
+            "CI/CD",
+            "Application Logging"
+        ],
+        "weekly_learning_hours": 6,
+        "deadline_weeks": 8,
+        "shift": "General",
+        "approved_leave": false
+    },
+    {
+        "employee_id": "EMP002",
+        "name": "Priya Reddy",
+        "journey": "promotion",
+        "current_role": "Software Engineer",
+        "target_role": "Senior Software Engineer",
+        "jd_version": "1.0",
+        "current_skills": [
+            "Python",
+            "SQL",
+            "REST API",
+            "Git",
+            "Docker"
+        ],
+        "required_skills": [
+            "Python",
+            "SQL",
+            "REST API",
+            "Git",
+            "Docker",
+            "System Design",
+            "Leadership",
+            "Cloud Architecture"
+        ],
+        "current_jd": "Develop and maintain backend applications.",
+        "target_jd": "Design scalable systems and lead engineering teams.",
+        "appraisal_score": 4.2,
+        "project_history": [
+            "Backend modernization",
+            "API migration"
+        ],
+        "positive_feedback": [
+            "Strong delivery ownership",
+            "Reliable technical skills"
+        ],
+        "improvement_feedback": [
+            "Needs architectural experience",
+            "Needs mentoring experience"
+        ],
+        "improvement_severity": 2,
+        "mentor_feedback": "Ready for larger responsibilities with architecture training.",
+        "weekly_learning_hours": 6,
+        "deadline_weeks": 12,
+        "shift": "Rotational",
+        "approved_leave": false
+    },
+    {
+        "employee_id": "EMP003",
+        "name": "Arjun Kumar",
+        "journey": "stack_shift",
+        "current_role": ".NET Developer",
+        "target_role": "Generative AI PoC Developer",
+        "jd_version": "1.0",
+        "current_skills": [
+            "C#",
+            ".NET",
+            "SQL",
+            "REST API",
+            "Git"
+        ],
+        "required_skills": [
+            "Python",
+            "FastAPI",
+            "LLM",
+            "RAG",
+            "Vector Database",
+            "Docker"
+        ],
+        "poc_brief": "Build a document question-answering assistant using RAG.",
+        "target_platform": "Generative AI",
+        "positive_feedback": [
+            "Strong backend development",
+            "Good API integration"
+        ],
+        "improvement_feedback": [
+            "Limited Python experience",
+            "No production RAG experience"
+        ],
+        "improvement_severity": 4,
+        "weekly_learning_hours": 6,
+        "deadline_weeks": 6,
+        "shift": "General",
+        "approved_leave": false
+    },
+    {
+        "employee_id": "EMP004",
+        "name": "Ravi Kumar",
+        "journey": "onboarding",
+        "current_role": "Graduate Engineer",
+        "target_role": "Data Engineer",
+        "jd_version": null,
+        "current_skills": [
+            "Python"
+        ],
+        "required_skills": [
+            "Python",
+            "SQL"
+        ],
+        "email": "ravi@example.com",
+        "weekly_learning_hours": -5,
+        "deadline_weeks": 4,
+        "shift": "General",
+        "approved_leave": false
+    }
+]

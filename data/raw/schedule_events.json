@@ -1,0 +1,29 @@
+[
+    {
+        "event_id": "EVT001",
+        "employee_id": "EMP001",
+        "event_type": "release_crunch",
+        "previous_weekly_hours": 6,
+        "updated_weekly_hours": 1.5,
+        "start_week": 1,
+        "duration_weeks": 2
+    },
+    {
+        "event_id": "EVT002",
+        "employee_id": "EMP002",
+        "event_type": "approved_leave",
+        "previous_weekly_hours": 6,
+        "updated_weekly_hours": 1.5,
+        "start_week": 1,
+        "duration_weeks": 2
+    },
+    {
+        "event_id": "EVT003",
+        "employee_id": "EMP003",
+        "event_type": "poc_workload_increase",
+        "previous_weekly_hours": 6,
+        "updated_weekly_hours": 1.5,
+        "start_week": 1,
+        "duration_weeks": 2
+    }
+]

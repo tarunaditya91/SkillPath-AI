@@ -1,0 +1,157 @@
+[
+    {
+        "module_id": "M01",
+        "skill": "Python",
+        "hours": 4,
+        "prerequisites": [],
+        "task": "Develop a Python data processing script",
+        "pass_threshold": 75,
+        "reviewer": "Python SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M02",
+        "skill": "SQL",
+        "hours": 3,
+        "prerequisites": [],
+        "task": "Write joins and aggregation queries",
+        "pass_threshold": 75,
+        "reviewer": "Database SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M03",
+        "skill": "FastAPI",
+        "hours": 4,
+        "prerequisites": [
+            "Python"
+        ],
+        "task": "Develop a REST API",
+        "pass_threshold": 80,
+        "reviewer": "Backend SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M04",
+        "skill": "Docker",
+        "hours": 3,
+        "prerequisites": [],
+        "task": "Containerize an application",
+        "pass_threshold": 75,
+        "reviewer": "DevOps SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M05",
+        "skill": "REST API",
+        "hours": 3,
+        "prerequisites": [],
+        "task": "Design and test REST endpoints",
+        "pass_threshold": 80,
+        "reviewer": "Backend SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M06",
+        "skill": "CI/CD",
+        "hours": 3,
+        "prerequisites": [
+            "Git"
+        ],
+        "task": "Build an automated CI pipeline",
+        "pass_threshold": 75,
+        "reviewer": "DevOps SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M07",
+        "skill": "Application Logging",
+        "hours": 2,
+        "prerequisites": [],
+        "task": "Implement structured logs",
+        "pass_threshold": 75,
+        "reviewer": "Backend SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M08",
+        "skill": "System Design",
+        "hours": 6,
+        "prerequisites": [
+            "REST API"
+        ],
+        "task": "Design a scalable microservices system",
+        "pass_threshold": 80,
+        "reviewer": "Solution Architect",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M09",
+        "skill": "Leadership",
+        "hours": 4,
+        "prerequisites": [],
+        "task": "Conduct a technical mentoring session",
+        "pass_threshold": 80,
+        "reviewer": "Engineering Manager",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M10",
+        "skill": "Cloud Architecture",
+        "hours": 5,
+        "prerequisites": [
+            "System Design"
+        ],
+        "task": "Design a secure cloud deployment",
+        "pass_threshold": 80,
+        "reviewer": "Cloud Architect",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M11",
+        "skill": "LLM",
+        "hours": 4,
+        "prerequisites": [
+            "Python"
+        ],
+        "task": "Build an LLM application",
+        "pass_threshold": 80,
+        "reviewer": "AI SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M12",
+        "skill": "Vector Database",
+        "hours": 3,
+        "prerequisites": [
+            "Python"
+        ],
+        "task": "Store embeddings and perform similarity search",
+        "pass_threshold": 80,
+        "reviewer": "AI SME",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M13",
+        "skill": "RAG",
+        "hours": 5,
+        "prerequisites": [
+            "LLM",
+            "Vector Database"
+        ],
+        "task": "Build a document question-answering pipeline",
+        "pass_threshold": 85,
+        "reviewer": "AI Architect",
+        "rubric_version": "1.0"
+    },
+    {
+        "module_id": "M14",
+        "skill": "Git",
+        "hours": 2,
+        "prerequisites": [],
+        "task": "Demonstrate branching and merging",
+        "pass_threshold": 75,
+        "reviewer": "Engineering SME",
+        "rubric_version": "1.0"
+    }
+]
