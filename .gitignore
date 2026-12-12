@@ -1,0 +1,22 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.streamlit/secrets.toml
+
+# Generated storage
+storage/*
+logs/*
+
+# Operating system files
+.DS_Store
+
+# IDE configuration
+.vscode/
