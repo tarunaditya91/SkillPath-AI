@@ -1,0 +1,9 @@
+bdf4f7e Complete functional and governance testing
+5efb02e Build SkillPath AI interactive Streamlit dashboard
+899717f Implement pipeline orchestration and drift monitoring
+126edda Implement feature store and dynamic learning plan engine
+bf930d6 Implement feature engineering and unified feature store
+0f40921 Implement ingestion, quality gates and multi-layer storage
+c1c1f10 Add synthetic employee and learning datasets
+d89125d Initialize modular project structure and dependencies
+ea16639 Initial project setup

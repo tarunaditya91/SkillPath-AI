@@ -1,0 +1,35 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.11.0, pytest-9.2.0, pluggy-1.7.0 -- /Users/maverick117/SkillPath-AI/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /Users/maverick117/SkillPath-AI
+plugins: anyio-4.16.0
+collecting ... collected 26 items
+
+tests/test_governance.py::test_employee_permissions PASSED               [  3%]
+tests/test_governance.py::test_employee_cannot_run_pipeline PASSED       [  7%]
+tests/test_governance.py::test_admin_permissions PASSED                  [ 11%]
+tests/test_governance.py::test_manager_review PASSED                     [ 15%]
+tests/test_governance.py::test_automatic_promotion_prohibited[employee] PASSED [ 19%]
+tests/test_governance.py::test_automatic_promotion_prohibited[manager] PASSED [ 23%]
+tests/test_governance.py::test_automatic_promotion_prohibited[ld_admin] PASSED [ 26%]
+tests/test_governance.py::test_automatic_promotion_prohibited[sme] PASSED [ 30%]
+tests/test_governance.py::test_unknown_role PASSED                       [ 34%]
+tests/test_governance.py::test_access_denied PASSED                      [ 38%]
+tests/test_skillpath.py::test_fitment_score[EMP001-50.0] PASSED          [ 42%]
+tests/test_skillpath.py::test_fitment_score[EMP002-62.5] PASSED          [ 46%]
+tests/test_skillpath.py::test_fitment_score[EMP003-0.0] PASSED           [ 50%]
+tests/test_skillpath.py::test_invalid_employee_excluded PASSED           [ 53%]
+tests/test_skillpath.py::test_schedule_adjustment[EMP001-3-4] PASSED     [ 57%]
+tests/test_skillpath.py::test_schedule_adjustment[EMP002-3-4] PASSED     [ 61%]
+tests/test_skillpath.py::test_schedule_adjustment[EMP003-4-6] PASSED     [ 65%]
+tests/test_skillpath.py::test_weekly_capacity[EMP001] PASSED             [ 69%]
+tests/test_skillpath.py::test_weekly_capacity[EMP002] PASSED             [ 73%]
+tests/test_skillpath.py::test_weekly_capacity[EMP003] PASSED             [ 76%]
+tests/test_skillpath.py::test_prerequisite_order PASSED                  [ 80%]
+tests/test_skillpath.py::test_human_approval PASSED                      [ 84%]
+tests/test_skillpath.py::test_plan_version_reproducibility PASSED        [ 88%]
+tests/test_skillpath.py::test_zero_capacity PASSED                       [ 92%]
+tests/test_skillpath.py::test_invalid_schedule_event PASSED              [ 96%]
+tests/test_skillpath.py::test_quarantine PASSED                          [100%]
+
+============================== 26 passed in 0.80s ==============================

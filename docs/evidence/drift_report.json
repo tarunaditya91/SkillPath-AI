@@ -1,0 +1,28 @@
+{
+    "generated_at": "2026-12-12T19:57:56.318831+00:00",
+    "metrics": {
+        "employee_count": 3,
+        "average_fitment": 37.5,
+        "average_urgency": 68.33333333333333,
+        "average_skill_gaps": 4,
+        "infeasible_plans": 0
+    },
+    "alerts": [
+        {
+            "employee_id": "EMP001",
+            "metric": "schedule_capacity_change",
+            "action": "Review regenerated learning plan"
+        },
+        {
+            "employee_id": "EMP002",
+            "metric": "schedule_capacity_change",
+            "action": "Review regenerated learning plan"
+        },
+        {
+            "employee_id": "EMP003",
+            "metric": "schedule_capacity_change",
+            "action": "Review regenerated learning plan"
+        }
+    ],
+    "review_required": true
+}

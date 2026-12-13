@@ -1,0 +1,184 @@
+{
+    "employee_id": "EMP003",
+    "journey": "stack_shift",
+    "target_role": "Generative AI PoC Developer",
+    "plan_version": "6b5eedf9dd16",
+    "rule_version": "1.0.0",
+    "feature_version": "1.0.0",
+    "source_version": "5585963393e8",
+    "generated_at": "2026-12-12T19:57:56.317652+00:00",
+    "urgency_score": 90.0,
+    "deadline_weeks": 6,
+    "total_required_hours": 23,
+    "available_hours": 27.0,
+    "completion_week": 6,
+    "unscheduled_hours": 0.0,
+    "deadline_feasible": true,
+    "missing_catalogue_skills": [],
+    "schedule_events": [
+        {
+            "event_id": "EVT003",
+            "employee_id": "EMP003",
+            "event_type": "poc_workload_increase",
+            "previous_weekly_hours": 6,
+            "updated_weekly_hours": 1.5,
+            "start_week": 1,
+            "duration_weeks": 2
+        }
+    ],
+    "modules": [
+        {
+            "module_id": "M01",
+            "skill": "Python",
+            "required_hours": 4,
+            "prerequisites": [],
+            "start_week": 1,
+            "completion_week": 3,
+            "weekly_allocations": [
+                {
+                    "week": 1,
+                    "hours": 1.5
+                },
+                {
+                    "week": 2,
+                    "hours": 1.5
+                },
+                {
+                    "week": 3,
+                    "hours": 1.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Develop a Python data processing script",
+            "pass_threshold": 75,
+            "reviewer": "Python SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M03",
+            "skill": "FastAPI",
+            "required_hours": 4,
+            "prerequisites": [
+                "Python"
+            ],
+            "start_week": 3,
+            "completion_week": 3,
+            "weekly_allocations": [
+                {
+                    "week": 3,
+                    "hours": 4.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Develop a REST API",
+            "pass_threshold": 80,
+            "reviewer": "Backend SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M11",
+            "skill": "LLM",
+            "required_hours": 4,
+            "prerequisites": [
+                "Python"
+            ],
+            "start_week": 3,
+            "completion_week": 4,
+            "weekly_allocations": [
+                {
+                    "week": 3,
+                    "hours": 1.0
+                },
+                {
+                    "week": 4,
+                    "hours": 3.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Build an LLM application",
+            "pass_threshold": 80,
+            "reviewer": "AI SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M12",
+            "skill": "Vector Database",
+            "required_hours": 3,
+            "prerequisites": [
+                "Python"
+            ],
+            "start_week": 4,
+            "completion_week": 4,
+            "weekly_allocations": [
+                {
+                    "week": 4,
+                    "hours": 3.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Store embeddings and perform similarity search",
+            "pass_threshold": 80,
+            "reviewer": "AI SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M13",
+            "skill": "RAG",
+            "required_hours": 5,
+            "prerequisites": [
+                "LLM",
+                "Vector Database"
+            ],
+            "start_week": 5,
+            "completion_week": 5,
+            "weekly_allocations": [
+                {
+                    "week": 5,
+                    "hours": 5.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Build a document question-answering pipeline",
+            "pass_threshold": 85,
+            "reviewer": "AI Architect",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M04",
+            "skill": "Docker",
+            "required_hours": 3,
+            "prerequisites": [],
+            "start_week": 5,
+            "completion_week": 6,
+            "weekly_allocations": [
+                {
+                    "week": 5,
+                    "hours": 1.0
+                },
+                {
+                    "week": 6,
+                    "hours": 2.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Containerize an application",
+            "pass_threshold": 75,
+            "reviewer": "DevOps SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        }
+    ],
+    "status": "draft_pending_human_approval",
+    "recommendation_only": true
+}

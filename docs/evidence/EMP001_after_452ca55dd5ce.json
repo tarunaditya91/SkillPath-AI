@@ -1,0 +1,154 @@
+{
+    "employee_id": "EMP001",
+    "journey": "onboarding",
+    "target_role": "Python Backend Developer",
+    "plan_version": "452ca55dd5ce",
+    "rule_version": "1.0.0",
+    "feature_version": "1.0.0",
+    "source_version": "ae1647168a7e",
+    "generated_at": "2026-12-12T19:57:56.316124+00:00",
+    "urgency_score": 70.0,
+    "deadline_weeks": 8,
+    "total_required_hours": 15,
+    "available_hours": 39.0,
+    "completion_week": 4,
+    "unscheduled_hours": 0.0,
+    "deadline_feasible": true,
+    "missing_catalogue_skills": [],
+    "schedule_events": [
+        {
+            "event_id": "EVT001",
+            "employee_id": "EMP001",
+            "event_type": "release_crunch",
+            "previous_weekly_hours": 6,
+            "updated_weekly_hours": 1.5,
+            "start_week": 1,
+            "duration_weeks": 2
+        }
+    ],
+    "modules": [
+        {
+            "module_id": "M03",
+            "skill": "FastAPI",
+            "required_hours": 4,
+            "prerequisites": [
+                "Python"
+            ],
+            "start_week": 1,
+            "completion_week": 3,
+            "weekly_allocations": [
+                {
+                    "week": 1,
+                    "hours": 1.5
+                },
+                {
+                    "week": 2,
+                    "hours": 1.5
+                },
+                {
+                    "week": 3,
+                    "hours": 1.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Develop a REST API",
+            "pass_threshold": 80,
+            "reviewer": "Backend SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M04",
+            "skill": "Docker",
+            "required_hours": 3,
+            "prerequisites": [],
+            "start_week": 3,
+            "completion_week": 3,
+            "weekly_allocations": [
+                {
+                    "week": 3,
+                    "hours": 3.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Containerize an application",
+            "pass_threshold": 75,
+            "reviewer": "DevOps SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M05",
+            "skill": "REST API",
+            "required_hours": 3,
+            "prerequisites": [],
+            "start_week": 3,
+            "completion_week": 4,
+            "weekly_allocations": [
+                {
+                    "week": 3,
+                    "hours": 2.0
+                },
+                {
+                    "week": 4,
+                    "hours": 1.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Design and test REST endpoints",
+            "pass_threshold": 80,
+            "reviewer": "Backend SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M06",
+            "skill": "CI/CD",
+            "required_hours": 3,
+            "prerequisites": [
+                "Git"
+            ],
+            "start_week": 4,
+            "completion_week": 4,
+            "weekly_allocations": [
+                {
+                    "week": 4,
+                    "hours": 3.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Build an automated CI pipeline",
+            "pass_threshold": 75,
+            "reviewer": "DevOps SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        },
+        {
+            "module_id": "M07",
+            "skill": "Application Logging",
+            "required_hours": 2,
+            "prerequisites": [],
+            "start_week": 4,
+            "completion_week": 4,
+            "weekly_allocations": [
+                {
+                    "week": 4,
+                    "hours": 2.0
+                }
+            ],
+            "unscheduled_hours": 0.0,
+            "hands_on_task": "Implement structured logs",
+            "pass_threshold": 75,
+            "reviewer": "Backend SME",
+            "rubric_version": "1.0",
+            "assessment_status": "pending",
+            "approval_status": "pending_human_review"
+        }
+    ],
+    "status": "draft_pending_human_approval",
+    "recommendation_only": true
+}

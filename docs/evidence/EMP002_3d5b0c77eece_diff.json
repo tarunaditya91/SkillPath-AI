@@ -1,0 +1,102 @@
+{
+    "employee_id": "EMP002",
+    "previous_version": "97e3e10518e8",
+    "updated_version": "3d5b0c77eece",
+    "previous_capacity": 72,
+    "updated_capacity": 63.0,
+    "capacity_reduction": 9.0,
+    "previous_completion_week": 3,
+    "updated_completion_week": 4,
+    "delay_weeks": 1,
+    "deadline_feasible": true,
+    "changed_modules": [
+        {
+            "module_id": "M08",
+            "skill": "System Design",
+            "old_start_week": 1,
+            "new_start_week": 1,
+            "old_completion_week": 1,
+            "new_completion_week": 3,
+            "old_allocations": [
+                {
+                    "week": 1,
+                    "hours": 6.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 1,
+                    "hours": 1.5
+                },
+                {
+                    "week": 2,
+                    "hours": 1.5
+                },
+                {
+                    "week": 3,
+                    "hours": 3.0
+                }
+            ]
+        },
+        {
+            "module_id": "M09",
+            "skill": "Leadership",
+            "old_start_week": 2,
+            "new_start_week": 3,
+            "old_completion_week": 2,
+            "new_completion_week": 4,
+            "old_allocations": [
+                {
+                    "week": 2,
+                    "hours": 4.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 3,
+                    "hours": 3.0
+                },
+                {
+                    "week": 4,
+                    "hours": 1.0
+                }
+            ]
+        },
+        {
+            "module_id": "M10",
+            "skill": "Cloud Architecture",
+            "old_start_week": 2,
+            "new_start_week": 4,
+            "old_completion_week": 3,
+            "new_completion_week": 4,
+            "old_allocations": [
+                {
+                    "week": 2,
+                    "hours": 2.0
+                },
+                {
+                    "week": 3,
+                    "hours": 3.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 4,
+                    "hours": 5.0
+                }
+            ]
+        }
+    ],
+    "change_reason": [
+        {
+            "event_id": "EVT002",
+            "employee_id": "EMP002",
+            "event_type": "approved_leave",
+            "previous_weekly_hours": 6,
+            "updated_weekly_hours": 1.5,
+            "start_week": 1,
+            "duration_weeks": 2
+        }
+    ],
+    "requires_human_review": true
+}

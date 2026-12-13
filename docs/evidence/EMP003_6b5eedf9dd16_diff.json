@@ -1,0 +1,170 @@
+{
+    "employee_id": "EMP003",
+    "previous_version": "d7398083c51e",
+    "updated_version": "6b5eedf9dd16",
+    "previous_capacity": 36,
+    "updated_capacity": 27.0,
+    "capacity_reduction": 9.0,
+    "previous_completion_week": 4,
+    "updated_completion_week": 6,
+    "delay_weeks": 2,
+    "deadline_feasible": true,
+    "changed_modules": [
+        {
+            "module_id": "M01",
+            "skill": "Python",
+            "old_start_week": 1,
+            "new_start_week": 1,
+            "old_completion_week": 1,
+            "new_completion_week": 3,
+            "old_allocations": [
+                {
+                    "week": 1,
+                    "hours": 4.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 1,
+                    "hours": 1.5
+                },
+                {
+                    "week": 2,
+                    "hours": 1.5
+                },
+                {
+                    "week": 3,
+                    "hours": 1.0
+                }
+            ]
+        },
+        {
+            "module_id": "M03",
+            "skill": "FastAPI",
+            "old_start_week": 1,
+            "new_start_week": 3,
+            "old_completion_week": 2,
+            "new_completion_week": 3,
+            "old_allocations": [
+                {
+                    "week": 1,
+                    "hours": 2.0
+                },
+                {
+                    "week": 2,
+                    "hours": 2.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 3,
+                    "hours": 4.0
+                }
+            ]
+        },
+        {
+            "module_id": "M11",
+            "skill": "LLM",
+            "old_start_week": 2,
+            "new_start_week": 3,
+            "old_completion_week": 2,
+            "new_completion_week": 4,
+            "old_allocations": [
+                {
+                    "week": 2,
+                    "hours": 4.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 3,
+                    "hours": 1.0
+                },
+                {
+                    "week": 4,
+                    "hours": 3.0
+                }
+            ]
+        },
+        {
+            "module_id": "M12",
+            "skill": "Vector Database",
+            "old_start_week": 3,
+            "new_start_week": 4,
+            "old_completion_week": 3,
+            "new_completion_week": 4,
+            "old_allocations": [
+                {
+                    "week": 3,
+                    "hours": 3.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 4,
+                    "hours": 3.0
+                }
+            ]
+        },
+        {
+            "module_id": "M13",
+            "skill": "RAG",
+            "old_start_week": 3,
+            "new_start_week": 5,
+            "old_completion_week": 4,
+            "new_completion_week": 5,
+            "old_allocations": [
+                {
+                    "week": 3,
+                    "hours": 3.0
+                },
+                {
+                    "week": 4,
+                    "hours": 2.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 5,
+                    "hours": 5.0
+                }
+            ]
+        },
+        {
+            "module_id": "M04",
+            "skill": "Docker",
+            "old_start_week": 4,
+            "new_start_week": 5,
+            "old_completion_week": 4,
+            "new_completion_week": 6,
+            "old_allocations": [
+                {
+                    "week": 4,
+                    "hours": 3.0
+                }
+            ],
+            "new_allocations": [
+                {
+                    "week": 5,
+                    "hours": 1.0
+                },
+                {
+                    "week": 6,
+                    "hours": 2.0
+                }
+            ]
+        }
+    ],
+    "change_reason": [
+        {
+            "event_id": "EVT003",
+            "employee_id": "EMP003",
+            "event_type": "poc_workload_increase",
+            "previous_weekly_hours": 6,
+            "updated_weekly_hours": 1.5,
+            "start_week": 1,
+            "duration_weeks": 2
+        }
+    ],
+    "requires_human_review": true
+}

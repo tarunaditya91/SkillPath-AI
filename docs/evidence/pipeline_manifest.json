@@ -1,0 +1,60 @@
+{
+    "run_id": "1877a76a-c32",
+    "execution_mode": "batch",
+    "started_at": "2026-12-12T19:57:55.431165+00:00",
+    "dataset_versions": {
+        "employees.json": "283d42d9c427",
+        "learning_catalogue.json": "2083b2f0dbd9",
+        "schedule_events.json": "7d6fd4271ec1"
+    },
+    "stages": [
+        {
+            "stage": "ingestion_validation_storage",
+            "status": "success",
+            "duration_seconds": 0.849
+        },
+        {
+            "stage": "schedule_event_validation",
+            "status": "success",
+            "duration_seconds": 0.0
+        },
+        {
+            "stage": "feature_engineering",
+            "status": "success",
+            "duration_seconds": 0.035
+        },
+        {
+            "stage": "learning_plan_generation",
+            "status": "success",
+            "duration_seconds": 0.002
+        },
+        {
+            "stage": "drift_monitoring",
+            "status": "success",
+            "duration_seconds": 0.001
+        }
+    ],
+    "status": "success",
+    "valid_employees": 3,
+    "feature_records": 3,
+    "feature_version": "1.0.0",
+    "rule_version": "1.0.0",
+    "prompt_version": "not_applicable_rule_based",
+    "plan_versions": {
+        "EMP001": {
+            "before": "9554e7ad2bdb",
+            "after": "452ca55dd5ce"
+        },
+        "EMP002": {
+            "before": "97e3e10518e8",
+            "after": "3d5b0c77eece"
+        },
+        "EMP003": {
+            "before": "d7398083c51e",
+            "after": "6b5eedf9dd16"
+        }
+    },
+    "monitoring_alerts": 3,
+    "completed_at": "2026-12-12T19:57:56.319083+00:00",
+    "duration_seconds": 0.888
+}
